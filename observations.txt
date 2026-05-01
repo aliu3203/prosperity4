@@ -1,0 +1,41 @@
+Magma Ink: Very hot product; Q, 1. How do company merges affect price? 2. Is this a luxury good? (Stationery is luxury?) 3. The product is scarce (limited-edition)
+
+Obsidian cutlery: Potential shutdown of other factories, is bad. Price is likely to plummet? 
+
+Pyroflex cell: How do taxes affect prices (we expect they should rise if taxes are levied, no?). 
+
+Thermalite Core: Very positive prediction (could it be too positive?) Projected # of users seems to more than double...(what corresponding change in price will this have?)
+
+Ashes of Phoenix: Shock factor, won't fare well with consumers: probably avoid.
+
+Scoria paste: Most likely going to have a surge in demand...(maybe look at toilet paper market during covid?)
+
+Lava cakes: What happens to products that have been recalled, or deemed unsafe? Analyze past products like these
+
+Volcanic Incense: What happens when a cult following promotes a product? Most likely a surge (will it revert though? Most likely not), probably buy
+
+Sulfer Reactor: This seems to be a consistent product, picnic basket--probably predicts how the market is overall doing, probably sensitive too
+
+
+
+GS_DarkMatter + GS_PlanetaryRINGS : Mean-reverting around 10k, Dark matter a little more volatile, can maybe actually predict off it? (Check data...). maybe perform EMA on the difference? 
+
+Pebbles constant
+
+GS Sum and Sleep Pods Sum correlated?
+Robot sum and panel sum
+
+SP_Choc and SP_Vanilla are opposite
+
+Orderbook imbalance: snackpack, galaxy-sound, UV, Oxygen -- unconfirmed
+
+Oxygen_Chocolate, Oxygen_Garlic -- potential correlation
+
+SP_Ras and SP_Straw : track ema of spread. Calculate z-score of ema. 
+
+All trades for all products occur simultaneously
+
+Mean Reverting:
+Robot_dishes
+Oxygen_shake_chocolate
+*Oxygen_shake_evening_breath
